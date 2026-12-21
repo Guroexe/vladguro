@@ -1,7 +1,7 @@
 {
   "name": "vlad.guro",
   "short_name": "vlad.guro",
-  "description": "vlad.guro — тату, IKONA, все ссылки",
+  "description": "vlad.guro — tattoo, IKONA, all links",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#030409",
